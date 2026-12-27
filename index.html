@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reza Bayat | IT & Systemintegration Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+    header h1 { font-size: 2.2rem; color: #fff; margin-bottom: 0.5rem; }
+    header p { color: var(--muted); font-size: 1.1rem; }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-top: 1rem;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    h2 {
+      font-size: 1.4rem;
+      color: #fff;
+      margin-bottom: 1rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+    .card h3 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.15rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Reza Bayat</h1>
+      <p>IT &amp; Systemintegration | Linux-Administration | Netzwerk &amp; Windows Lab</p>
+      <span class="badge">Nürnberg, Deutschland</span>
+    </header>
+
+    <section>
+      <h2>Schwerpunkte &amp; Lernpfad</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Linux &amp; Bash</h3>
+          <p>Ubuntu Server, Systemadministration, Rechteverwaltung, Paketmanagement, Logs und Automatisierung mit Bash-Skripten.</p>
+        </div>
+        <div class="card">
+          <h3>Windows &amp; Microsoft</h3>
+          <p>Vorbereitung auf Windows Server, PowerShell-Grundlagen, Benutzerverwaltung und Systemintegration im Laborumfeld.</p>
+        </div>
+        <div class="card">
+          <h3>Netzwerk &amp; Virtualisierung</h3>
+          <p>Praktische Übungen mit Oracle VirtualBox, IP-Konfiguration, Routing-Grundlagen und Simulationen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projekte &amp; Dokumentation</h2>
+      <div class="card" style="margin-bottom: 2.5rem;">
+        <p>Hier dokumentiere ich schrittweise meine praktischen Übungen, Befehlsreferenzen und Mini-Projekte aus dem Bereich Systemadministration. Neue Beiträge folgen laufend.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Reza Bayat · GitHub: <a href="https://github.com/rezabayat-tech">github.com/rezabayat-tech</a></p>
+    </footer>
+  </div>
+</body>
+</html>
