@@ -49,7 +49,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(260px, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1.25rem;
       margin-bottom: 2.5rem;
     }
@@ -115,26 +115,28 @@
         <div class="card">
           <h3>System-Monitoring-Skript (sys_check.sh)</h3>
           <p>Automatisierte Systemprüfung für Ubuntu Server mit Bash, Cron, <code>systemctl</code> und <code>awk</code>. Überwacht Dienste, CPU-/RAM-Auslastung sowie Festplattenspeicher und protokolliert die Ergebnisse strukturiert. <em>(Abgeschlossen)</em></p>
-        </div>
+        </p>
         <div class="card">
           <h3>Ubuntu Server 24.04 Lab: SSH &amp; Apache2</h3>
           <p>Einrichtung eines Webservers (Apache2), passwortloser Fernzugriff per SSH-Key (Ed25519) und Absicherung der Ports mit der Firewall UFW. Erfolgreich über HTTP 200 und <code>ufw status</code> verifiziert. <em>(Abgeschlossen / Lab-Übung)</em></p>
-        </div>
+        </p>
         <div class="card">
           <h3>Statische IP &amp; Netplan-Konfiguration</h3>
           <p>Netzwerkkonfiguration über YAML-Dateien in <code>/etc/netplan/</code>, Anwendung mit <code>netplan apply</code> und Fehleranalyse. <em>(Lab-Übung)</em></p>
-        </div>
+        </p>
         <div class="card">
           <h3>Windows PowerShell &amp; VirtualBox Port Forwarding</h3>
           <p>Verbindung zwischen Windows-Host und Linux-Gastsystem per SSH (<code>2222→22</code>) und HTTP (<code>8080→80</code>) über VirtualBox NAT Port Forwarding sowie Troubleshooting in PowerShell. <em>(Abgeschlossen / Lab-Übung)</em></p>
-        </div>
-        <div class="card">
+        </p>
           <h3>UFW &amp; Ed25519 Hardening</h3>
           <p>Konfiguration aktiver Firewall-Regeln (<code>OpenSSH</code>, <code>Apache Full</code>) und schlüsselbasierter SSH-Authentifizierung unter Ubuntu Server 24.04. <em>(Abgeschlossen / Lab-Übung)</em></p>
-        </div>
+        </p>
         <div class="card">
           <h3>Linux-Systemadministration &amp; Troubleshooting</h3>
           <p>Praxisnahe Fehleranalyse (u. a. <code>ERR_CONNECTION_REFUSED</code>, <code>sudo</code>-TTY), Log-Prüfung und strukturierte Dokumentation im Lab-Log. <em>(Lab-Übung)</em></p>
-        </div>
-      </div>
+        </p>
+      </p>
     </section>
+<footer>
+  <p>Reza Bayat · Nürnberg, Deutschland · <a href="https://github.com/rezabayat-tech">GitHub</a></p>
+</footer>
